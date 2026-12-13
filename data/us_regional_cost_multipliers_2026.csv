@@ -1,0 +1,26 @@
+region_id,us_region,metro_or_market,zip3_prefixes,blended_cost_multiplier,skilled_labor_multiplier,materials_delivery_multiplier,est_blended_trade_hourly_usd,sample_2000sqft_remodel_mid_usd,market_tier
+REG-01,Pacific Coast,San Francisco Bay Area & Silicon Valley CA,940-949|950-951,1.38,1.52,1.14,118.50,186768,High-Cost Coastal Metro
+REG-02,Northeast,New York City & Northern NJ / Long Island,100-119|070-079,1.37,1.50,1.13,117.00,185415,High-Cost Coastal Metro
+REG-03,Pacific Coast,Los Angeles & Orange County CA,900-928,1.32,1.43,1.11,111.50,178648,High-Cost Coastal Metro
+REG-04,Northeast,Boston & Eastern Massachusetts,018-024,1.33,1.45,1.10,113.00,180002,High-Cost Coastal Metro
+REG-05,Pacific Coast,San Diego CA,919-921,1.29,1.39,1.10,108.40,174588,High-Cost Coastal Metro
+REG-06,Pacific Northwest,Seattle Tacoma & Bellevue WA,980-984,1.25,1.34,1.09,104.50,169175,Upper-Cost Metro
+REG-07,Mid-Atlantic,Washington DC Northern VA & Suburban MD,200-209|220-223,1.22,1.30,1.07,101.40,165115,Upper-Cost Metro
+REG-08,Pacific Northwest,Portland Metro OR,970-972,1.16,1.22,1.06,95.20,156994,Upper-Cost Metro
+REG-09,Mountain West,Denver & Boulder Front Range CO,800-805,1.10,1.14,1.04,88.90,148874,Above-Baseline Metro
+REG-10,Midwest,Chicago & Collar Counties IL,600-608,1.14,1.20,1.04,93.60,154288,Above-Baseline Metro
+REG-11,Northeast,Philadelphia & Delaware Valley PA/NJ,190-194|080-084,1.12,1.17,1.03,91.30,151581,Above-Baseline Metro
+REG-12,Midwest,Minneapolis-St. Paul MN,550-555,1.08,1.12,1.02,87.40,146167,Above-Baseline Metro
+REG-13,US National,US National Baseline (1.00x Reference),000-999,1.00,1.00,1.00,78.00,135339,National Baseline
+REG-14,Southeast,Miami Fort Lauderdale & West Palm Beach FL,330-334,1.03,1.04,1.02,81.10,139399,Near-Baseline Sunbelt
+REG-15,Mountain West,Phoenix & Scottsdale AZ,850-853,0.99,0.98,1.00,76.40,133986,Near-Baseline Sunbelt
+REG-16,Southeast,Atlanta Metro GA,300-303,0.98,0.97,0.99,75.70,132632,Near-Baseline Sunbelt
+REG-17,South Central,Austin & Central Texas TX,786-787,0.98,0.97,0.99,75.70,132632,Near-Baseline Sunbelt
+REG-18,South Central,Dallas-Fort Worth Metroplex TX,750-753|760-762,0.97,0.96,0.98,74.90,131279,Near-Baseline Sunbelt
+REG-19,Southeast,Charlotte & Raleigh-Durham NC,275-282,0.96,0.95,0.98,74.10,129925,Near-Baseline Sunbelt
+REG-20,South Central,Houston Metro TX,770-775,0.96,0.95,0.98,74.10,129925,Near-Baseline Sunbelt
+REG-21,Southeast,Tampa & Orlando Central FL,327-328|335-338,0.95,0.93,0.98,72.50,128572,Moderate-Cost Sunbelt
+REG-22,Midwest,Columbus Cincinnati & Cleveland OH,430-432|441|452,0.93,0.90,0.97,70.20,125865,Moderate-Cost Heartland
+REG-23,Midwest,Indianapolis IN & Kansas City MO/KS,460-462|640-641,0.92,0.89,0.96,69.40,124512,Moderate-Cost Heartland
+REG-24,Midwest,Midwest Secondary Cities & Regional Towns,465-479|500-528|610-639,0.89,0.86,0.95,67.10,120452,Lower-Cost Heartland
+REG-25,South & Rural,Deep South & Rural Non-Metro Counties,350-369|386-397|716-729,0.86,0.81,0.94,63.20,116392,Lower-Cost Rural

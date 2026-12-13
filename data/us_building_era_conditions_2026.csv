@@ -1,0 +1,5 @@
+condition_id,building_era_name,year_built_range,labor_prep_multiplier,recommended_contingency_pct,demo_tearout_included,typical_gc_overhead_pct,primary_hidden_scope_risks
+ERA-01,Modern Existing Home,2000 or Newer,1.00,10,true,12,Standard modern Romex wiring and PEX/PVC plumbing; minor finish leveling or fixture relocation
+ERA-02,Existing Home Remodel,1975 to 1999,1.00,15,true,15,GFCI/AFCI code upgrades; subfloor squeaks; aging copper/polybutylene transitions; outdated HVAC duct sizing
+ERA-03,Pre-1975 Older Home,1974 or Earlier,1.08,20,true,18,Galvanized/cast-iron drain stacks; ungrounded or undersized 100A panels; out-of-plumb framing; plaster demo; potential lead/asbestos testing (excluded from base bid)
+ERA-04,New Build / Unfinished Space,Unfinished Shell or New Framing,0.88,8,false,12,No existing finish tear-out or haul-off required; open stud walls accelerate rough-in MEP labor by ~12%

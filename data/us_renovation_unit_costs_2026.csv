@@ -1,0 +1,22 @@
+category_id,category_group,project_name,unit,cosmetic_usd,mid_range_usd,upscale_gut_usd,labor_share_min_pct,labor_share_max_pct,equipment_share_pct,material_waste_allowance_pct,bid_range_low_pct,bid_range_high_pct,reference_calculator_url
+CAT-01,Interior Rooms,Kitchen Remodel,sq_ft,75.00,195.00,360.00,43,51,4,8,-13,16,https://homecostgenie.com/kitchen-remodel-cost-calculator
+CAT-02,Interior Rooms,Full / Primary Bathroom Remodel,each_bath,6800.00,16500.00,34000.00,49,57,4,8,-13,16,https://homecostgenie.com/bathroom-remodel-cost-calculator
+CAT-03,Interior Rooms,Half Bath / Powder Room Remodel,each_room,2800.00,5800.00,11500.00,47,55,4,8,-13,16,https://homecostgenie.com/bathroom-remodel-cost-calculator
+CAT-04,Interior Rooms,Living Dining & Bedrooms Remodel,sq_ft,12.00,24.00,56.00,49,55,4,8,-13,16,https://homecostgenie.com/cost-to-remodel-a-house
+CAT-05,Interior Rooms,Laundry & Mudroom Remodel,each_room,2400.00,6200.00,13500.00,49,55,4,8,-13,16,https://homecostgenie.com/cost-to-remodel-a-house
+CAT-06,Interior Rooms,Basement Finishing & Remodel,sq_ft,28.00,58.00,98.00,48,56,5,8,-13,16,https://homecostgenie.com/cost-to-remodel-a-house
+CAT-07,Surfaces & Envelope,Flooring Installation (LVP / Hardwood / Tile),sq_ft,5.50,10.50,18.00,41,46,5,8,-13,16,https://homecostgenie.com/flooring-cost-calculator
+CAT-08,Surfaces & Envelope,Interior Paint & Drywall Repair,home_sq_ft,3.20,5.40,8.80,68,74,5,8,-13,16,https://homecostgenie.com/home-renovation-cost-per-square-foot
+CAT-09,Surfaces & Envelope,Windows & Exterior Doors Replacement,each_opening,620.00,980.00,1850.00,39,45,4,8,-13,16,https://homecostgenie.com/window-replacement-cost-calculator
+CAT-10,Surfaces & Envelope,Roofing & Gutters Replacement,roof_sq_ft,4.80,6.90,13.50,50,53,6,8,-13,16,https://homecostgenie.com/roof-replacement-cost-calculator
+CAT-11,Surfaces & Envelope,Siding & Exterior Paint,wall_sq_ft,3.60,9.80,16.50,47,62,6,8,-13,16,https://homecostgenie.com/siding-cost-calculator
+CAT-12,Structure & MEP Systems,Load-Bearing Wall Beam / Foundation Repair,each_project,2600.00,7400.00,18500.00,57,64,7,8,-13,16,https://homecostgenie.com/cost-to-remodel-a-house
+CAT-13,Structure & MEP Systems,Electrical Panel Upgrade (200A) & Rewiring,each_panel_or_home_sf,2600.00,4400.00,7800.00,66,70,4,8,-13,16,https://homecostgenie.com/electrical-panel-upgrade-cost-calculator
+CAT-14,Structure & MEP Systems,Plumbing Repiping & Water Heater,home_sq_ft,1.80,4.90,9.60,62,64,4,8,-13,16,https://homecostgenie.com/cost-to-remodel-a-house
+CAT-15,Structure & MEP Systems,HVAC Replacement & Attic Insulation,home_sq_ft,2.40,5.80,10.80,48,52,5,8,-13,16,https://homecostgenie.com/cost-to-remodel-a-house
+CAT-16,Outdoor & Additions,Garage Door Epoxy Flooring or ADU Prep,garage_sq_ft,11.00,26.00,125.00,43,53,5,8,-13,16,https://homecostgenie.com/home-addition-cost-calculator
+CAT-17,Outdoor & Additions,Lawn Sod Landscaping & Sprinklers,yard_sq_ft,2.60,5.20,10.50,49,52,6,8,-13,16,https://homecostgenie.com/home-renovation-cost-per-square-foot
+CAT-18,Outdoor & Additions,Privacy Fence Installation (Wood / Vinyl),linear_ft,24.00,42.00,68.00,44,50,6,8,-13,16,https://homecostgenie.com/fence-cost-calculator
+CAT-19,Outdoor & Additions,Deck Porch & Stamped Patio,sq_ft,28.00,58.00,95.00,47,52,5,8,-13,16,https://homecostgenie.com/deck-cost-calculator
+CAT-20,Outdoor & Additions,Home Addition (Bump-Out / Primary Suite / 2nd Story),sq_ft,165.00,245.00,340.00,50,56,6,8,-13,16,https://homecostgenie.com/home-addition-cost-calculator
+CAT-21,Outdoor & Additions,In-Ground & Above-Ground Swimming Pool,each_pool,13500.00,52000.00,88000.00,45,52,7,8,-13,16,https://homecostgenie.com/
